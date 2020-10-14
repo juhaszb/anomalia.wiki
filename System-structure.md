@@ -13,7 +13,7 @@ The system consists of components, which are illustrated on the first diagram. T
 
 *  Browsing animation: Using this interface users can inspect the animations, which have been uploaded to the Webshop, signing in is not required.
 
-* * Creating comment: Using this interface users that are signed in, can comment on uploaded animations.
+*  Creating comment: Using this interface users that are signed in, can comment on uploaded animations.
 
 *  Purchasing animation: Users can buy animations, through this interface, signing in is needed.
 
