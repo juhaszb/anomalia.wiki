@@ -6,6 +6,11 @@ We will set up continuous integration for every component of the project. This w
 
 ## Parser
 
+We will use theese tools for the parser:
+* AFL:
+* Valgrind:
+* Infer:
+
 ## Frontend
 
 The frontend of the system is implemented with Angular, a Typescript based frontend framework. 
