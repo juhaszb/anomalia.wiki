@@ -3,12 +3,18 @@
 ## Biztonsági követelmények és célok
 
 * Bizalmasság
+
 User adatokat csak az adott user és admin tudja
 Adminisztrátor az oldalon mindenhez hozzáférhet
+
 * Integritás
+
 User csak saját adatait módosíthatja
+
 Admin minden user adatait módosíthatja
+
 Csak admin törölhet usereket
+
 * Elérhetőség
 Mindig legyen elérhető
 * Authentikáció
