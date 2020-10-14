@@ -38,7 +38,7 @@ For browsing animations, the user doesn’t have to be logged in. They can view 
 
 To buy an animation, first the user has to sign in. If the user tries to buy an animation without being signed in, the request is rejected. If they are signed in, the user data manager assigns the animation their account, and the request is successful.
 
-[!buy_animation](https://user-images.githubusercontent.com/15946784/96029191-997ec680-0e5a-11eb-9cf1-b6e52d37cbc4.png)
+![buy_animation](https://user-images.githubusercontent.com/15946784/96029191-997ec680-0e5a-11eb-9cf1-b6e52d37cbc4.png)
 
 ### Comment animation
 
