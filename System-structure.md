@@ -1,8 +1,10 @@
 # System structure
 
 The system consists of components, which are illustrated on the first diagram. The system provides the following 9 interfaces, that users can use:
-User registration: Using this interface, users can register to the webshop and start using its services afterwards.
-Signing in: This interface lets users to log in to the webshop and use its services, which are only available after signing in, such as uploading animations, buying animations, etc...
+
+* * Uregistration: Using this interface, users can register to the webshop and start using its services afterwards.
+
+* * Signing in: This interface lets users to log in to the webshop and use its services, which are only available after signing in, such as uploading animations, buying animations, etc...
 
 * * Deleting user: Using this interface, users with admin role, can delete registered users from the system.
 
