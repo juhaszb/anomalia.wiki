@@ -1,10 +1,10 @@
 The first step in the development of the webshop is to define the requirements. The team will determine the functional requirements using the existing homework page descriptions. The documentation will provide UML diagrams, to better understand the necessities.
 
 As the system will also have a large number of users, so a wide range of scenarios need to be prepared. The application will have two roles:
-* customer
+* user
 * admin
  
-### Customers:
+### Users:
 * Can register to the application
 * Can log in the application
 * Can upload animations to the server
