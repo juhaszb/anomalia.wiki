@@ -18,8 +18,10 @@ Signing in: This interface lets users to log in to the webshop and use its servi
 
 * * Deleting animation: This interface lets users with admin role to delete animations from the webshop.
 
-[Ábra component /w UMLsec]
+![component](https://user-images.githubusercontent.com/47385483/96029639-393c5480-0e5b-11eb-8ade-7391405866a3.png)
 
 The user data is stored in the user database. For managing data, a separate component, the user data manager is used.  Storing animations is done the same way, using an animation database, and an animation data manager. In order to track which users purchased which animations, we create user-animation associations. User-animation associations require the ids of animations and users. Therefore, we create an interface (Query id) between the two logical components. The animation data manager has functions that are only available for users with admin role, so it must know the users’ role. The animation data manager can access this information through a dedicated interface (Query role) between the two data managers. The actions of the data managers are logged and saved to the log component. The animation manager uses the system time component to log the time an animation was purchased.
+
+![component2](https://user-images.githubusercontent.com/47385483/96029663-42c5bc80-0e5b-11eb-9dea-b7aee4234e40.png)
 
 Extending the system’s component diagram with UMLsec, we can show security requirements. The crucial resources of the system, the databases and the log are tagged with <<critical>> stereotype. The critical aspects of the databases are also shown by using tagged values. The components using database and log are dependent on those resources, this is shown through dependencies. The dependencies are also tagged with stereotypes, indicating the security requirements that are expected during the usage of those resources. Tagged values on the interfaces, that are available for users, show which aspect of the system should be protected by the components that implement the interface.
