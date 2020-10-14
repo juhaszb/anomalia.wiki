@@ -3,20 +3,20 @@
 ## Biztonsági követelmények és célok
 
 * Bizalmasság
-* * User adatokat csak az adott user és admin tudja
-* * Adminisztrátor az oldalon mindenhez hozzáférhet
+ * User adatokat csak az adott user és admin tudja
+ * Adminisztrátor az oldalon mindenhez hozzáférhet
 * Integritás
-* *  User csak saját adatait módosíthatja
-* * Admin minden user adatait módosíthatja
-* * Csak admin törölhet usereket
+ *  User csak saját adatait módosíthatja
+ * Admin minden user adatait módosíthatja
+ * Csak admin törölhet usereket
 * Elérhetőség
-* * Mindig legyen elérhető
+ * Mindig legyen elérhető
 * Authentikáció
-* * Felhasználók csak bejelentkezés után használhatja a rendszert
+ * Felhasználók csak bejelentkezés után használhatja a rendszert
 * Authorizáció
-* * Usert/Képet csak admin törölhet
+ * Usert/Képet csak admin törölhet
 * Auditálás
-* * Logolni kell
+ * Logolni kell
 
 ## Asset
 * fizikai asset (szerver)
