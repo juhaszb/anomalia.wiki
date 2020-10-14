@@ -9,9 +9,10 @@ We will set up continuous integration for every component of the project. This w
 ## Frontend
 
 The frontend of the system is implemented with Angular, a Typescript based frontend framework. 
+
 We will use different tools:
 
-* Cypress complete end-to-end testing library
+* Cypress: complete end-to-end testing library
 
 * TsLint: extensible static analysis tool that checks TypeScript code for readability, maintainability, and functionality errors
 
