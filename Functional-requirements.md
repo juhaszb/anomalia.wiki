@@ -13,7 +13,7 @@ As the system will also have a large number of users, so a wide range of scenari
 * Can comment on the animation picture
  
 ### Admin:
-* Admin also have all consumer functionalities
+* Admin also have all user functionalities
 * Can delete users
 * Can delete pictures and animation
 * Should operate the webshop
