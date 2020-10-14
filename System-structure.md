@@ -1,23 +1,23 @@
 
 The system consists of components, which are illustrated on the first diagram. The system provides the following 9 interfaces, that users can use:
 
-* * Uregistration: Using this interface, users can register to the webshop and start using its services afterwards.
+*  User registration: Using this interface, users can register to the webshop and start using its services afterwards.
 
-* * Signing in: This interface lets users to log in to the webshop and use its services, which are only available after signing in, such as uploading animations, buying animations, etc...
+*  Signing in: This interface lets users to log in to the webshop and use its services, which are only available after signing in, such as uploading animations, buying animations, etc...
 
-* * Deleting user: Using this interface, users with admin role, can delete registered users from the system.
+*  Deleting user: Using this interface, users with admin role, can delete registered users from the system.
 
-* * Fetching user data: Using this interface, user data can be retrieved.
+*  Fetching user data: Using this interface, user data can be retrieved.
 
-* * Uploading animation: Through this interface, users that are logged in are able to upload animations to the webshop, publishing it for selling.
+*  Uploading animation: Through this interface, users that are logged in are able to upload animations to the webshop, publishing it for selling.
 
-* * Browsing animation: Using this interface users can inspect the animations, which have been uploaded to the Webshop, signing in is not required.
+*  Browsing animation: Using this interface users can inspect the animations, which have been uploaded to the Webshop, signing in is not required.
 
 * * Creating comment: Using this interface users that are signed in, can comment on uploaded animations.
 
-* * Purchasing animation: Users can buy animations, through this interface, signing in is needed.
+*  Purchasing animation: Users can buy animations, through this interface, signing in is needed.
 
-* * Deleting animation: This interface lets users with admin role to delete animations from the webshop.
+*  Deleting animation: This interface lets users with admin role to delete animations from the webshop.
 
 
 ![component2](https://user-images.githubusercontent.com/47385483/96029663-42c5bc80-0e5b-11eb-9dea-b7aee4234e40.png)
