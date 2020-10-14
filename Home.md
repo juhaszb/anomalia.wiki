@@ -13,5 +13,6 @@ During this course, the team will participate in weekly voice meetings, where ev
 * **Parser**: C++
 * **Frontend**: Angular + Typescript
 * **Backend**: Django + Python
+* **Database**: MySQL
 
 The client-server communication will be with REST API (JSON). The authentication will be with JWT Token.
