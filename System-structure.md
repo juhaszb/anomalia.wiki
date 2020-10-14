@@ -1,4 +1,3 @@
-# System structure
 
 The system consists of components, which are illustrated on the first diagram. The system provides the following 9 interfaces, that users can use:
 
