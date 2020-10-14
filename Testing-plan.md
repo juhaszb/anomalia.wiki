@@ -7,9 +7,9 @@ We will set up continuous integration for every component of the project. This w
 ## Parser
 
 We will use theese tools for the parser:
-* AFL:fuzzer that employs genetic algorithms in order to efficiently uncover hidden bugs
-* Valgrind:
-* Infer:
+* AFL: fuzzer that employs genetic algorithms in order to efficiently uncover hidden bugs
+* Valgrind: tool for memory debugging, memory leak detection and profiling
+* Infer: a static code analysis tool 
 
 ## Frontend
 
