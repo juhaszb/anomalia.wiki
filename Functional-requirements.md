@@ -16,4 +16,6 @@ As the system will also have a large number of users, so a wide range of scenari
 * Admin also have all consumer functionalities
 * Can delete users
 * Can delete pictures and animation
-* Should operate the webshop   
+* Should operate the webshop
+
+![Házi feladat ábrák-Use case](https://user-images.githubusercontent.com/47385483/96031764-13fd1580-0e5e-11eb-91bb-f129b9e064d4.png)   
