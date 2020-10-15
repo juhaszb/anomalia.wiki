@@ -1,48 +1,50 @@
-# Security requirements
+## Security requirements and goals
 
-## Biztonsági követelmények és célok
+* Confidentiality
+    * Only administrators and the user who owns the data can access user data.
+    * Administrators are able to access every data on the webpage.
 
-* Bizalmasság
+* Integrity
+    * Users can only edit their own data.
+    * Admins can edit every users' data.
+    * Only admins can delete users.
 
-User adatokat csak az adott user és admin tudja
-Adminisztrátor az oldalon mindenhez hozzáférhet
+* Availability
+    * Every function of the website should be always available.
 
-* Integritás
+* Authentication
+    * Users can only use the website after signing in (Except the register and browse function)
 
-User csak saját adatait módosíthatja
+* Authorization
+    * Only administrators can delete users and animations
 
-Admin minden user adatait módosíthatja
+* Auditing
+    * Every user action will be logged.
 
-Csak admin törölhet usereket
+## Assets
+* Physical assets (server)
+* Human assets (users)
+* Logic assets (database)
 
-* Elérhetőség
-Mindig legyen elérhető
-* Authentikáció
-Felhasználók csak bejelentkezés után használhatja a rendszert
-* Authorizáció
-Usert/Képet csak admin törölhet
-* Auditálás
-Logolni kell
+## Attack model elaboration
 
-## Asset
-* fizikai asset (szerver)
-* emberi asset (felhasználók)
-* logikai asset (adatbázis)
+* Spoofing
+    * Stealing a password with social engineering
 
-## Támadó modell kidolgozása
+* Tampering
+    * Changing other users' animations
 
-* Megszemélyesítés (spoofing)
-Valaki szósöl endzsiníringgel ellopja a jelszót
-* Hamisítás (tampering)
-Másik felhasználó képét megváltoztatja
-* Tevékenység letagadás (repudiation)
-Valaha belépett
-* Információ szivárgás (information disclosure)
-Bejelentkezve maradt és más látja
-* Szolgáltatás-megtagadás
-Elvágod a netet
-* Jogosultsági szint emelés
-Sima felhasználó megpróbál admin jogokat szerezni
+* Repudiation
+   * Denying of buying an animation
+
+* Information disclosure
+    * Staying signed in and someone else starts using the account
+
+* Denial of service
+    * Trying to block the communication between the server and the clients
+
+*  Elevation of privilege
+    * Trying to get admin privileges as a normal user
 
 
 ![Házi feladat ábrák-Dataflow](https://user-images.githubusercontent.com/36887090/96032581-2b88ce00-0e5f-11eb-9209-b9464f3f3357.png)
