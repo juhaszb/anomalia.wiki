@@ -1,5 +1,8 @@
 ## Security requirements and goals
 
+Knowing the funcitional requirements we can outline the system and its environment. The system is used by the users and the admin, and it also has interactions with them. The requests received from the admin and users and their behaviour cannot be controlled, so these interactions raise trust issues. It is shown as red dashed lines on the diagrams. 
+The security requirements of the webshop are in six category: CIA and AAA. Each category has its own requirements, which are the following:
+
 * Confidentiality
     * Only administrators and the user who owns the data can access user data.
     * Administrators are able to access every data on the webpage.
@@ -20,6 +23,9 @@
 
 * Auditing
     * Every user action will be logged.
+
+### Webshop and its environment
+![Házi feladat ábrák-Enviroment](https://user-images.githubusercontent.com/47385483/96169052-dd88ce80-0f21-11eb-9d5e-54ef98492ae9.png)
 
 ## Assets
 * Physical assets (server)
