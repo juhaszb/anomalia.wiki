@@ -57,9 +57,9 @@ The security requirements of the webshop are in six category: CIA and AAA. Each 
 
 # Security functionality requirements
 
-First of all, in this application we need to use authentication. We will use password based authentication (we could use biometric or even hardware token based authentication, but in case of this application that wouldn't be practical). The user will log in through a browser. 
-
-A user can be an administrator or a user. There are certain actions only administrators can do, because of this, we have to check if he is authorized to make it. (For example: only an administrator can delete a user). To achieve this, we use Role-based access control (RBAC).
+First of all, in this application we need to use authentication. We will use password based authentication (we could use biometric or even hardware token based authentication, but in case of this application that wouldn't be practical). The user will log in through a browser.
+ 
+The user can also be an administrator. There are certain actions only administrators can do, because of this, we have to check if he is authorized to make it. (For example: only an administrator can delete a user). To achieve this, we use Role-based access control (RBAC).
 
 Administrators can access the personal data. They can delete users, pictures, animations and of course have all the features that a normal user has.
 
