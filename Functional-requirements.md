@@ -6,10 +6,10 @@ As the system will also have a large number of users, so a wide range of scenari
  
 ### Users:
 * Can register to the application
-* Can log in the application
+* Can log in to and out of the application
 * Can upload animations to the server
 * Can view the uploaded animation previews 
-* Can buy animations
+* Can buy and downloads animations
 * Can comment on the animation picture
  
 ### Admin:
@@ -18,4 +18,5 @@ As the system will also have a large number of users, so a wide range of scenari
 * Can delete pictures and animation
 * Should operate the webshop
 
-![Házi feladat ábrák-Use case](https://user-images.githubusercontent.com/47385483/96031764-13fd1580-0e5e-11eb-91bb-f129b9e064d4.png)
+### Use case diagram of the system
+![Házi feladat ábrák-Use case](https://user-images.githubusercontent.com/36678764/96309176-12218680-1005-11eb-87e8-1a7202592b31.png)
