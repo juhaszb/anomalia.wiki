@@ -14,7 +14,7 @@ When a user attempts to sign in, they have to provide some credentials: their us
 
 ### Sign out
 
-Users that are logged in can sign out. If the user is signed in, the system kicks the user and they can no longer use the services that require signing in.
+Users that are signed in can sign out. If the user is signed in, the system terminates the user's session and the user can no longer use the services that require signing in.
 
 ![sign_out](https://user-images.githubusercontent.com/36678764/95865635-2fd1c000-0d67-11eb-9794-42430c46c50e.png)
 
