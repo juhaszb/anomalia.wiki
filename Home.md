@@ -21,6 +21,6 @@ The client-server communication will be with REST API (JSON). The authentication
 
 * [Functional requirements](https://github.com/juhaszb/anomalia/wiki/Functional-requirements)
 * [Security functionality requirements](https://github.com/juhaszb/anomalia/wiki/Security-functionality-requirements)
-* [System behaviour](https://github.com/juhaszb/anomalia/wiki/System-behaviour)
 * [System structure](https://github.com/juhaszb/anomalia/wiki/System-structure)
+* [System behaviour](https://github.com/juhaszb/anomalia/wiki/System-behaviour)
 * [Testing plan](https://github.com/juhaszb/anomalia/wiki/Testing-plan)
