@@ -52,10 +52,10 @@ The security requirements of the webshop are in six category: CIA and AAA. Each 
 *  Elevation of privilege
     * Trying to get admin privileges as a normal user
 
-## The system's dataflow image
+## The system's dataflow diagram
 ![Házi feladat ábrák-Dataflow](https://user-images.githubusercontent.com/36887090/96032581-2b88ce00-0e5f-11eb-9209-b9464f3f3357.png)
 
-# Security functionality requirements
+## Security functionality requirements
 
 First of all, in this application we need to use authentication. We will use password based authentication (we could use biometric or even hardware token based authentication, but in case of this application that wouldn't be practical). The user will log in through a browser.
  
