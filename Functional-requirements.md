@@ -6,10 +6,10 @@ As the system will also have a large number of users, so a wide range of scenari
  
 ### Users:
 * Can register to the application
-* Can log in to and out of the application
+* Can log in and out of the application
 * Can upload animations to the server
 * Can view the uploaded animation previews 
-* Can buy and downloads animations
+* Can buy and download animations
 * Can comment on the animation picture
  
 ### Admin:
