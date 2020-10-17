@@ -6,7 +6,7 @@ We will set up continuous integration for every component of the project. This w
 
 ## Parser
 
-We will use theese tools for the parser:
+We will use these tools for the parser:
 * [AFL](https://lcamtuf.coredump.cx/afl/): fuzzer that employs genetic algorithms in order to efficiently uncover hidden bugs
 * [Valgrind](https://valgrind.org/): tool for memory debugging, memory leak detection and profiling
 * [Infer](https://fbinfer.com/): a static code analysis tool 
