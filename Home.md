@@ -20,10 +20,14 @@ During this course, the team will participate in weekly voice meetings, where ev
 
 The client-server communication will be through a REST API (JSON). The authentication will use JWT Tokens.
 
-# Table of contents
+# Design
 
 * [Functional requirements](https://github.com/juhaszb/anomalia/wiki/Functional-requirements)
 * [Security requirements](https://github.com/juhaszb/anomalia/wiki/Security-requirements)
 * [System structure](https://github.com/juhaszb/anomalia/wiki/System-structure)
 * [System behaviour](https://github.com/juhaszb/anomalia/wiki/System-behaviour)
 * [Testing plan](https://github.com/juhaszb/anomalia/wiki/Testing-plan)
+
+# Documentation
+
+* [Backend documentation](https://github.com/juhaszb/anomalia/wiki/Backend-documentation)
