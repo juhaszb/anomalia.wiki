@@ -28,7 +28,7 @@ The `animation` application provides the main functionality of the system. It le
 
 For parsing and validating the files uploaded by users, it uses the C++ parser created in the second phase of this homework. The C++ code is exported as a Python module using pybind11 - for details, see the source code and documentation of the parser. For generating preview images, it loads the first CIFF image of the CAFF file, uses the parser's ability to create a [PPM image](https://en.wikipedia.org/wiki/Netpbm) from a CIFF file, then uses the [Pillow](https://pillow.readthedocs.io/en/stable/) imaging library for Python to convert the PPM image to a JPEG image, that can be sent to a browser.
 
-The applications manages its data using Django models in `models.py`. The `Animation` model contains the data about an animation: its owner, path of the preview image on the server, the url of the preview image that can be sent to browsers, the CAFF file itself, and the users who have bought the animation. The owner is a foreign key that references a `User` instance, and the users who have purchased are referenced with a many to many connection to `User` instances.
+The applications manages its data using Django models in `models.py`. The `Animation` model contains the data about an animation: its owner, path of the preview image on the server, the URL of the preview image that can be sent to browsers, the CAFF file itself, and the users who have bought the animation. The owner is a foreign key that references a `User` instance, and the users who have purchased are referenced with a many to many connection to `User` instances.
 
 The `Comment` model stores the data for a comment on an animation. It references the animation with a foreign key to an `Animation` instance, and it contains the text of the comment.
 
@@ -123,7 +123,7 @@ For testing the backend, we used a combination of static analysis and dynamic te
 
 [Pylint](https://www.pylint.org/) is a linter and static analysis tool for Python. It can be used to detect problems in Python code, categorized into severity levels like errors, warnings, recommended refactorings and coding conventions. We also used the Pylint Django plugin, which provides additional analysis for Django projects.
 
-For analyzing the code, we ran Pylint set to notify about fatal errors and other errors. Here is the result with the final code:
+For analysing the code, we ran Pylint set to notify about fatal errors and other errors. Here is the result with the final code:
 
 ```
 $ pylint --load-plugins pylint_django --disable=all --enable=F,E animation user webshop
