@@ -16,7 +16,7 @@ During this course, the team will participate in weekly voice meetings, where ev
 * **Parser**: C++
 * **Frontend**: Angular + Typescript
 * **Backend**: Django + Python
-* **Database**: MySQL
+* **Database**: (<del>MySQL</del>) SQLite - the default database provided by Django is perfectly fine for this application, a heavier DBMS would only increase complexity without adding functionality or security to the system.
 
 The client-server communication will be through a REST API (JSON). The authentication will use JWT Tokens.
 
