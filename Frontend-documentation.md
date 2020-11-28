@@ -41,3 +41,29 @@ This module contains two page, with the corresponding components:
 * Only available for ADMIN user
 * The main functionality is to list users, and delete them
 ![kép](https://user-images.githubusercontent.com/43032990/100524653-45d1fd80-31ba-11eb-92b1-6b21332bfe04.png)
+
+# Components logic
+In most cases of frontend development, the aplication doesn't hace exact planned schema, and the page component operates as local god-class. We tried to outsource different part business logic, so we added [Ngrx](https://ngrx.io/) to the application. This is a redux based Angular library for persistent and independent data storage.
+![kép](https://ngrx.io/generated/images/guide/store/state-management-lifecycle.png)
+
+## A regular page component structure:
+### HTML
+Provides the view structure for the component
+### Component
+Provides a connection layer between business logic and view
+### Store
+Provides business logic and data to the corresponding component, but not limited to it.
+### Effects
+This part is managing the side effects between Component and Store communication
+
+
+# Testing the frontend
+## Static analysis
+### Tslint
+[Tslint](https://palantir.github.io/tslint/) is a linter for Typescript. It can be used to detect problems in Typescript code, categorized into severity levels like errors, warnings. We can set a common setting in `tslint.json`, which in return will provide for the frontend developers the same coding conventions. Usually the development tools warn the developers for the errors, but Tslint provide a script for us to check the whole application to have the same style, structure.
+## End-to-end testing
+For frontend testing we have chosen [Cypress](https://www.cypress.io/). It is a powerful tool, which not only provides end-to-end testing, but it is a complete testing framework.
+### Cypress
+End-to-End testing is useful to control the whole application testing (backend-frontend). All in all it provides an interface where the chosen library (here is the cypress) creates scenario which behaves like a user controlling the application, and based on the expected behaviour it shows the correct operation of the application. We created multiple test scenarios to check the expected behaviour.
+
+![kép](https://user-images.githubusercontent.com/43032990/100524806-8120fc00-31bb-11eb-902a-69f11e68a648.png)
