@@ -43,7 +43,7 @@ This module contains two page, with the corresponding components:
 ![kép](https://user-images.githubusercontent.com/43032990/100524653-45d1fd80-31ba-11eb-92b1-6b21332bfe04.png)
 
 # Components logic
-In most cases of frontend development, the aplication doesn't hace exact planned schema, and the page component operates as local god-class. We tried to outsource different part business logic, so we added [Ngrx](https://ngrx.io/) to the application. This is a redux based Angular library for persistent and independent data storage.
+In most cases of frontend development, the application doesn't have exact planned schema, and the page component operates as local god-class. We tried to outsource different part business logic, so we added [Ngrx](https://ngrx.io/) to the application. This is a redux based Angular library for persistent and independent data storage.
 ![kép](https://ngrx.io/generated/images/guide/store/state-management-lifecycle.png)
 
 ## A regular page component structure:
