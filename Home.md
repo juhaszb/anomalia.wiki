@@ -30,5 +30,6 @@ The client-server communication will be through a REST API (JSON). The authentic
 
 # Documentation
 
-* [Backend documentation](https://github.com/juhaszb/anomalia/wiki/Backend-documentation)
 * [Parser documentation](https://github.com/juhaszb/anomalia/wiki/Parser-Documentation)
+* [Backend documentation](https://github.com/juhaszb/anomalia/wiki/Backend-documentation)
+* [Frontend documentation](https://github.com/juhaszb/anomalia/wiki/Frontend-documentation)
